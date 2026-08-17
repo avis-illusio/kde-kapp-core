@@ -1,0 +1,9 @@
+[package]
+name = "kapp-ipc"
+description = "KDE KApp DBus IPC 层：服务注册/发现、消息总线、调用者校验（ARCHITECTURE §1/§2/§9）"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]

@@ -1,0 +1,8 @@
+# Rust 构建产物
+/target
+
+# 编辑器/系统
+.idea/
+.vscode/
+*.swp
+.DS_Store

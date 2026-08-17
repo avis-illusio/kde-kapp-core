@@ -1,0 +1,9 @@
+[package]
+name = "kapp-core"
+description = "KDE KApp 应用基础框架：配置、Plasma 主题跟随、日志、i18n（ARCHITECTURE §1）"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]

@@ -1,0 +1,20 @@
+# core/ — 共享核心 Cargo workspace（虚拟工作区根）
+#
+# 所有应用共享的 Rust workspace（GOVERNANCE §7 / ARCHITECTURE §1）。
+# 仅容纳共享 crate；各应用 crate 位于 projects/<name>/，以 path 依赖链接本工作区
+# （Cargo 限制：workspace 成员必须位于根目录层级之下，故应用不入成员表）。
+
+[workspace]
+resolver = "2"
+members = [
+    "crates/kapp-core",
+    "crates/kapp-ipc",
+    "crates/kapp-pkg",
+    "crates/kapp-common",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.85"

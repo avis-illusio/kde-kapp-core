@@ -1,0 +1,9 @@
+[package]
+name = "kapp-pkg"
+description = "KDE KApp 包与版本模型：应用元数据（名称/版本/来源），供 Application Manager 统一管理（ARCHITECTURE §1）"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
