@@ -16,14 +16,14 @@ core/
 
 ## 应用如何接入
 
-各应用 crate 位于 `projects/<name>/`，通过 **path 依赖**链接共享 crate（GOVERNANCE §7）：
+各应用 crate 位于 `projects/<name>/`，通过 **git 依赖**链接共享 crate（GOVERNANCE §7）：
 
 ```toml
-kapp-core = { path = "../../core/crates/kapp-core" }
+kapp-core = { git = "https://github.com/avis-illusio/kde-kapp-core.git", rev = "<commit>" }
 ```
 
-Cargo 限制 workspace 成员必须位于根目录层级之下，因此 `projects/` 下的应用不入成员表，
-各自独立构建（`cargo run` 于应用目录内执行）。
+- 本仓库公开，HTTPS URL 拉取无需任何凭据；改私有后需换 `ssh://` URL 或配置凭据。
+- 共享 crate 的 API 属于公共契约（ARCHITECTURE §1），变更须声明影响面（HANDSHAKE §5）。
 
 ## 规则
 
