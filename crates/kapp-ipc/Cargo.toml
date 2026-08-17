@@ -1,9 +1,11 @@
 [package]
 name = "kapp-ipc"
-description = "KDE KApp DBus IPC 层：服务注册/发现、消息总线、调用者校验（ARCHITECTURE §1/§2/§9）"
+description = "KDE KApp DBus IPC 层：服务注册/发现、公共接口、调用者校验（ARCHITECTURE §1/§2/§9）"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
 rust-version.workspace = true
 
 [dependencies]
+# DBus 公共契约统一走 zbus 5（所有应用锁定同一主版本；默认特性含 async-io 执行器，blocking-api 依赖它）
+zbus = "5"
